@@ -1,3 +1,4 @@
+#include<stdio.h>
 #include "operations.h"
 
 double addition(double a, double b) {
@@ -17,3 +18,4 @@ double division(double a, double b) {
         return 0;
     }
     return a / b;
+}
