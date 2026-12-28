@@ -16,4 +16,4 @@ double division(double a, double b) {
         printf("Erreur : division par zero !\n");
         return 0;
     }
-    return a / b
+    return a / b;
